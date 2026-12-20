@@ -1,5 +1,7 @@
 # JustFill MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mrmaciej1-justfill-mcp-a596dd31/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mrmaciej1-justfill-mcp-a596dd31)
+
 [![mrmaciej1/justfill-mcp MCP server](https://glama.ai/mcp/servers/mrmaciej1/justfill-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mrmaciej1/justfill-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/justfill-mcp)](https://pypi.org/project/justfill-mcp/)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.mrmaciej1%2Fjustfill--pdf--forms-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=justfill)
